@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1420 1640" width="1420" height="1640" font-family="Inter, Arial, sans-serif">
+<style>.t{font-size:13px;fill:#20123A}.s{font-size:11px;fill:#6b6478}.d{stroke:#6b6478;stroke-width:.8;fill:none}.n{font-size:12px;font-weight:700;fill:#fff}</style>
+<rect width="1420" height="1640" fill="#FBFAF7"/>
+<text x="170" y="60" style="font-size:24px;font-weight:700;fill:#20123A">Входная группа · план расстановки</text>
+<text x="170" y="86" class="s">ДофаминМед · редакция 08 · размеры в мм · h до плиты 2960, потолок 2750</text>
+<rect x="170.0" y="290.0" width="602.0" height="1170.0" fill="#EDE9E3"/>
+<rect x="90.0" y="210.0" width="80.0" height="1290.0" fill="#2B2633"/>
+<rect x="90.0" y="1460.0" width="706.0" height="40.0" fill="#2B2633"/>
+<rect x="90.0" y="210.0" width="330.0" height="80.0" fill="#2B2633"/>
+<rect x="714.0" y="210.0" width="82.0" height="80.0" fill="#2B2633"/>
+<rect x="772.0" y="210.0" width="24.0" height="417.0" fill="#2B2633"/>
+<rect x="772.0" y="807.0" width="24.0" height="693.0" fill="#2B2633"/>
+<line x1="420.0" y1="290.0" x2="420.0" y2="490.0" stroke="#2B2633" stroke-width="2"/>
+<path d="M420.0 490.0 A200.0 200.0 0 0 0 620.0 290.0" class="d" stroke-dasharray="4 3"/>
+<rect x="624.0" y="278.0" width="86.0" height="2.4000000000000004" fill="#9fc6e3"/>
+<text x="567.0" y="186.0" class="t" text-anchor="middle">Вход с крыльца</text>
+<path d="M772.0 627.0 L796.0 627.0 M772.0 807.0 L796.0 807.0" stroke="#2B2633" stroke-width="2"/>
+<text x="822.0" y="717.0" class="t" transform="rotate(90 822.0 717.0)" text-anchor="middle">Арка в зал ожидания 900, h 2250 →</text>
+<rect x="251.0" y="1120.0" width="440.0" height="68.0" rx="60" fill="#FFFFFF" stroke="#2B2633" stroke-width="1"/>
+<circle cx="471.0" cy="1154.0" r="11" fill="#20123A"/><text x="471.0" y="1158.0" class="n" text-anchor="middle">1</text>
+<rect x="261.0" y="1188.0" width="420.0" height="122.0" rx="4" fill="#F1EEE9" stroke="#2B2633" stroke-width="1"/>
+<circle cx="471.0" cy="1249.0" r="11" fill="#20123A"/><text x="471.0" y="1253.0" class="n" text-anchor="middle">2</text>
+<rect x="170.0" y="314.0" width="120.0" height="300.0" rx="4" fill="#E6DFD4" stroke="#2B2633" stroke-width="1"/>
+<circle cx="230.0" cy="464.0" r="11" fill="#20123A"/><text x="230.0" y="468.0" class="n" text-anchor="middle">3</text>
+<rect x="170.0" y="654.0" width="6.2" height="120.0" rx="4" fill="#cfd6dc" stroke="#2B2633" stroke-width="1"/>
+<circle cx="173.1" cy="714.0" r="11" fill="#20123A"/><text x="173.1" y="718.0" class="n" text-anchor="middle">4</text>
+<rect x="176.0" y="830.0" width="90.0" height="244.0" rx="12" fill="#CBBFB1" stroke="#2B2633" stroke-width="1"/>
+<circle cx="221.0" cy="952.0" r="11" fill="#20123A"/><text x="221.0" y="956.0" class="n" text-anchor="middle">5</text>
+<rect x="700.0" y="350.0" width="72.0" height="84.0" rx="4" fill="#FFFFFF" stroke="#2B2633" stroke-width="1"/>
+<circle cx="736.0" cy="392.0" r="11" fill="#20123A"/><text x="736.0" y="396.0" class="n" text-anchor="middle">6</text>
+<circle cx="734.0" cy="496.0" r="30.0" fill="#fff" stroke="#2B2633"/><circle cx="734.0" cy="496.0" r="11" fill="#20123A"/><text x="734.0" y="500.0" class="n" text-anchor="middle">7</text>
+<circle cx="366.0" cy="1370.0" r="50.0" fill="#8b8681" stroke="#2B2633"/>
+<circle cx="576.0" cy="1370.0" r="50.0" fill="#8b8681" stroke="#2B2633"/>
+<rect x="230.0" y="1448.0" width="482.0" height="6.0" fill="#9B7BFF"/>
+<circle cx="471.0" cy="1412.0" r="11" fill="#20123A"/><text x="471.0" y="1416.0" class="n" text-anchor="middle">8</text>
+<circle cx="346.0" cy="1170.0" r="22.0" fill="none" stroke="#B08A57" stroke-width="1.5" stroke-dasharray="3 2"/>
+<circle cx="471.0" cy="1170.0" r="22.0" fill="none" stroke="#B08A57" stroke-width="1.5" stroke-dasharray="3 2"/>
+<circle cx="596.0" cy="1170.0" r="22.0" fill="none" stroke="#B08A57" stroke-width="1.5" stroke-dasharray="3 2"/>
+<circle cx="340.0" cy="480.0" r="6" fill="none" stroke="#6b6478"/><path d="M334.0 480.0 h12 M340.0 474.0 v12" stroke="#6b6478" stroke-width=".8"/>
+<circle cx="600.0" cy="480.0" r="6" fill="none" stroke="#6b6478"/><path d="M594.0 480.0 h12 M600.0 474.0 v12" stroke="#6b6478" stroke-width=".8"/>
+<circle cx="340.0" cy="800.0" r="6" fill="none" stroke="#6b6478"/><path d="M334.0 800.0 h12 M340.0 794.0 v12" stroke="#6b6478" stroke-width=".8"/>
+<circle cx="600.0" cy="800.0" r="6" fill="none" stroke="#6b6478"/><path d="M594.0 800.0 h12 M600.0 794.0 v12" stroke="#6b6478" stroke-width=".8"/>
+<circle cx="470.0" cy="1000.0" r="6" fill="none" stroke="#6b6478"/><path d="M464.0 1000.0 h12 M470.0 994.0 v12" stroke="#6b6478" stroke-width=".8"/>
+<rect x="350.0" y="580.0" width="240.0" height="120.0" fill="none" stroke="#6b6478" stroke-dasharray="5 3"/><text x="470.0" y="646.0" class="s" text-anchor="middle">кондиционер кассетный (потолок)</text>
+<path d="M313.0 1454.0 a7 7 0 0 1 14 0z" fill="#FF6B7A" stroke="#a31826"/><text x="330.0" y="1458.0" class="s"></text>
+<path d="M615.0 1454.0 a7 7 0 0 1 14 0z" fill="#FF6B7A" stroke="#a31826"/><text x="632.0" y="1458.0" class="s"></text>
+<text x="471.0" y="1438.0" class="s" text-anchor="middle">розетки за стойкой: 2 × (4×220 + 2 RJ45), h300</text>
+<path d="M464.0 1454.0 a7 7 0 0 1 14 0z" fill="#FF6B7A" stroke="#a31826"/><text x="481.0" y="1458.0" class="s"></text>
+<text x="471.0" y="1490.0" class="s" text-anchor="middle" fill="#fff" style="fill:#fff">220 знак/неон, h2500</text>
+<path d="M759.0 480.0 a7 7 0 0 1 14 0z" fill="#FF6B7A" stroke="#a31826"/><text x="776.0" y="484.0" class="s"></text>
+<text x="760.0" y="462.0" class="s" text-anchor="end">220 автомат, h300</text>
+<path d="M169.0 714.0 a7 7 0 0 1 14 0z" fill="#FF6B7A" stroke="#a31826"/><text x="186.0" y="718.0" class="s">220 подсветка зеркала</text>
+<rect x="386.0" y="286.0" width="8" height="8" fill="#20123A"/><text x="380.0" y="314.0" class="s" text-anchor="end">выкл. h900</text>
+<line x1="170.0" y1="1564.0" x2="772.0" y2="1564.0" class="d"/>
+<line x1="166.0" y1="1568.0" x2="174.0" y2="1560.0" stroke="#2B2633"/>
+<line x1="768.0" y1="1568.0" x2="776.0" y2="1560.0" stroke="#2B2633"/>
+<text x="471.0" y="1559.0" class="s" text-anchor="middle">3010</text>
+<line x1="170.0" y1="150.0" x2="420.0" y2="150.0" class="d"/>
+<line x1="166.0" y1="154.0" x2="174.0" y2="146.0" stroke="#2B2633"/>
+<line x1="416.0" y1="154.0" x2="424.0" y2="146.0" stroke="#2B2633"/>
+<text x="295.0" y="145.0" class="s" text-anchor="middle">1250</text>
+<line x1="420.0" y1="150.0" x2="714.0" y2="150.0" class="d"/>
+<line x1="416.0" y1="154.0" x2="424.0" y2="146.0" stroke="#2B2633"/>
+<line x1="710.0" y1="154.0" x2="718.0" y2="146.0" stroke="#2B2633"/>
+<text x="567.0" y="145.0" class="s" text-anchor="middle">1470 вход</text>
+<line x1="714.0" y1="150.0" x2="772.0" y2="150.0" class="d"/>
+<line x1="710.0" y1="154.0" x2="718.0" y2="146.0" stroke="#2B2633"/>
+<line x1="768.0" y1="154.0" x2="776.0" y2="146.0" stroke="#2B2633"/>
+<text x="743.0" y="145.0" class="s" text-anchor="middle">290</text>
+<line x1="251.0" y1="1532.0" x2="691.0" y2="1532.0" class="d"/>
+<line x1="247.0" y1="1536.0" x2="255.0" y2="1528.0" stroke="#2B2633"/>
+<line x1="687.0" y1="1536.0" x2="695.0" y2="1528.0" stroke="#2B2633"/>
+<text x="471.0" y="1527.0" class="s" text-anchor="middle">2200 стойка</text>
+<line x1="40.0" y1="290.0" x2="40.0" y2="1460.0" class="d"/>
+<line x1="36.0" y1="294.0" x2="44.0" y2="286.0" stroke="#2B2633"/>
+<line x1="36.0" y1="1464.0" x2="44.0" y2="1456.0" stroke="#2B2633"/>
+<text x="34.0" y="875.0" class="s" text-anchor="middle" transform="rotate(-90 34.0 875.0)">5850</text>
+<line x1="884.0" y1="290.0" x2="884.0" y2="627.0" class="d"/>
+<line x1="880.0" y1="294.0" x2="888.0" y2="286.0" stroke="#2B2633"/>
+<line x1="880.0" y1="631.0" x2="888.0" y2="623.0" stroke="#2B2633"/>
+<text x="878.0" y="458.5" class="s" text-anchor="middle" transform="rotate(-90 878.0 458.5)">1685</text>
+<line x1="884.0" y1="627.0" x2="884.0" y2="807.0" class="d"/>
+<line x1="880.0" y1="631.0" x2="888.0" y2="623.0" stroke="#2B2633"/>
+<line x1="880.0" y1="811.0" x2="888.0" y2="803.0" stroke="#2B2633"/>
+<text x="878.0" y="717.0" class="s" text-anchor="middle" transform="rotate(-90 878.0 717.0)">900</text>
+<line x1="884.0" y1="807.0" x2="884.0" y2="1460.0" class="d"/>
+<line x1="880.0" y1="811.0" x2="888.0" y2="803.0" stroke="#2B2633"/>
+<line x1="880.0" y1="1464.0" x2="888.0" y2="1456.0" stroke="#2B2633"/>
+<text x="878.0" y="1133.5" class="s" text-anchor="middle" transform="rotate(-90 878.0 1133.5)">3265</text>
+<line x1="106.0" y1="1120.0" x2="106.0" y2="1460.0" class="d"/>
+<line x1="102.0" y1="1124.0" x2="110.0" y2="1116.0" stroke="#2B2633"/>
+<line x1="102.0" y1="1464.0" x2="110.0" y2="1456.0" stroke="#2B2633"/>
+<text x="100.0" y="1290.0" class="s" text-anchor="middle" transform="rotate(-90 100.0 1290.0)">1700 до стены</text>
+<text x="471.0" y="870.0" class="t" text-anchor="middle" style="font-size:15px;font-weight:700">Входная группа 17,6 м²</text>
+<text x="471.0" y="888.0" class="s" text-anchor="middle">проход от входа к стойке ≥ 2200</text>
+<text x="1010" y="140" style="font-size:15px;font-weight:700;fill:#20123A">Экспликация</text>
+<circle cx="1020" cy="166" r="11" fill="#20123A"/><text x="1020" y="170" class="n" text-anchor="middle">1</text>
+<text x="1040" y="170" class="t">Стойка ресепшена на 2 рабочих места</text>
+<text x="1040" y="186" class="s">2200×700, h1075</text>
+<circle cx="1020" cy="212" r="11" fill="#20123A"/><text x="1020" y="216" class="n" text-anchor="middle">2</text>
+<text x="1040" y="216" class="t">Рабочий стол персонала h740</text>
+<text x="1040" y="232" class="s">тумба по центру, 2 моноблока</text>
+<circle cx="1020" cy="258" r="11" fill="#20123A"/><text x="1020" y="262" class="n" text-anchor="middle">3</text>
+<text x="1040" y="262" class="t">Гардероб встроенный 1500×600</text>
+<text x="1040" y="278" class="s">h2750, фасады грег</text>
+<circle cx="1020" cy="304" r="11" fill="#20123A"/><text x="1020" y="308" class="n" text-anchor="middle">4</text>
+<text x="1040" y="308" class="t">Зеркало в рост 600×1700 с подсветкой</text>
+<text x="1040" y="324" class="s">арочный верх</text>
+<circle cx="1020" cy="350" r="11" fill="#20123A"/><text x="1020" y="354" class="n" text-anchor="middle">5</text>
+<text x="1040" y="354" class="t">Банкетка 1200×450</text>
+<text x="1040" y="370" class="s">букле грег, дуб; мягкие панели</text>
+<circle cx="1020" cy="396" r="11" fill="#20123A"/><text x="1020" y="400" class="n" text-anchor="middle">6</text>
+<text x="1040" y="400" class="t">Автомат для бахил напольный</text>
+<text x="1040" y="416" class="s">табличка, санитайзер</text>
+<circle cx="1020" cy="442" r="11" fill="#20123A"/><text x="1020" y="446" class="n" text-anchor="middle">7</text>
+<text x="1040" y="446" class="t">Урна с педалью 20 л для использованных бахил</text>
+<circle cx="1020" cy="488" r="11" fill="#20123A"/><text x="1020" y="492" class="n" text-anchor="middle">8</text>
+<text x="1040" y="492" class="t">Световая панель</text>
+<text x="1040" y="508" class="s">знак ДофаминМед, неоновая волна</text>
+<text x="1010" y="558" style="font-size:15px;font-weight:700;fill:#20123A">Условные обозначения</text>
+<path d="M1013 584 a7 7 0 0 1 14 0z" fill="#FF6B7A" stroke="#a31826"/>
+<text x="1040" y="588" class="s" style="font-size:12px">Розетки и выводы</text>
+<circle cx="1020" cy="610" r="6" fill="none" stroke="#6b6478"/>
+<text x="1040" y="614" class="s" style="font-size:12px">Даунлайт 4000 K, Ra ≥ 90</text>
+<circle cx="1020" cy="636" r="8" fill="none" stroke="#B08A57" stroke-dasharray="3 2"/>
+<text x="1040" y="640" class="s" style="font-size:12px">Подвес, опаловый шар ⌀220</text>
+<rect x="1012" y="659" width="16" height="5" fill="#9B7BFF"/>
+<text x="1040" y="666" class="s" style="font-size:12px">Знак и неон на стене</text>
+<text x="1010" y="718" class="s">Эскиз. Перед изготовлением – контрольные обмеры,</text><text x="1010" y="734" class="s">проект электрики и проверка путей эвакуации.</text>
+</svg>
